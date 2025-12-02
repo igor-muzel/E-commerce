@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <title>VipModas</title>
+  </head>
+  <body>
+    <div id="vip-frete" class="vip-header">
+      <p id="frete-brasil">Frete Grátis para todo o Brasil Pague com</p>
+      <img src="assets/pix.png" alt="pix" id="img-pix" />
+      <p id="pix">PIX</p>
+    </div>
+    <header class="container-header">
+      <div id="vip-modas">
+        <img src="assets/vip-modas.svg" alt="vip-modas" id="img-vip-modas" />
+        <div id="container-navegacao">
+          <nav id="navegacao-header">
+            <a>Missão e valores</a>
+            <a>Politíca de Privacidade</a>
+            <a>Quem Somos</a>
+            <a>Serviços</a>
+          </nav>
+
+          <div id="input-digite-procura">
+            <input
+              type="text"
+              name="digite-procura"
+              id="digite-procura"
+              placeholder="Digite o que você procura"
+            />
+          </div>
+        </div>
+
+        <ul class="ul-icones-header">
+          <li class="li-icones-header">
+            <img
+              src="assets/duvidas.svg"
+              alt="dúvidas?"
+              class="icones-header"
+            />
+            <a href="#">Dúvidas?</a>
+          </li>
+          <li class="li-icones-header">
+            <img
+              src="assets/favoritos.svg"
+              alt="favoritos"
+              class="icones-header"
+            />
+            <a href="#">Favoritos</a>
+          </li>
+          <li class="li-icones-header">
+            <img src="assets/pedidos.svg" alt="pedidos" class="icones-header" />
+            <a href="#">Pedidos</a>
+          </li>
+          <li class="li-icones-header">
+            <img
+              src="assets/minhaConta.svg"
+              alt="minha conta"
+              class="icones-header"
+            />
+            <a href="#">Minha conta</a>
+          </li>
+          <li class="li-icones-header">
+            <img
+              src="assets/carrinho.svg"
+              alt="carrinho"
+              class="icones-header"
+            />
+            <a href="#">Carrinho</a>
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <div class="container-opcoes-vip-modas">
+        <ul class="ul-opcoes-vip-modas">
+          <li class="li-opcoes-vip-modas">
+            <img src="assets/acessorios.svg" alt="acessorios" />
+            <p class="opcoes-roupas" id="p-acessórios">Acessórios</p>
+          </li>
+          <li class="li-opcoes-vip-modas">
+            <img src="assets/bermudas.svg" alt="bermudas" />
+            <p class="opcoes-roupas" id="p-bermudas">Bermudas</p>
+          </li>
+          <li class="li-opcoes-vip-modas">
+            <img src="assets/blusas.svg" alt="blusas" />
+            <p class="opcoes-roupas" id="p-blusas">Blusas</p>
+          </li>
+          <li class="li-opcoes-vip-modas">
+            <img src="assets/calcas.svg" alt="calcas" />
+            <p class="opcoes-roupas" id="p-calcas">Calças</p>
+          </li>
+          <li class="li-opcoes-vip-modas">
+            <img src="assets/camisas.svg" alt="camisas" />
+            <p class="opcoes-roupas" id="p-camisas">Camisas</p>
+          </li>
+          <li class="li-opcoes-vip-modas">
+            <img src="assets/camisetas.svg" alt="camisetas" />
+            <p class="opcoes-roupas" id="p-camisetas">Camisetas</p>
+          </li>
+          <li class="li-opcoes-vip-modas">
+            <p class="opcoes-roupas" id="p-promocoes">Promoções Exclusivas</p>
+          </li>
+        </ul>
+        <div
+          class="opcoes-roupas container-menu-categoria"
+          onclick="abrirBurguer()"
+        >
+
+        <div class="carrossel-container">
+    
+ 
+    </div>
+          <i id="burguer" class="material-icons">menu</i>
+          <p class="menu-categoria">Categorias</p>
+          <menu id="menuBurguer">
+            <ul id="lista-burguer">
+              <li class="pessoa feminino">Feminino</li>
+              <li class="pessoa masculino">Masculino</li>
+              <li class="pessoa infantil">Infantil</li>
+            </ul>
+          </menu>
+        </div>
+      </div>
+
+    <section class="container-banner">
+        <div class="bolinha bolinha-1"></div>
+        <div class="bolinha bolinha-2"></div>
+        <div class="bolinha bolinha-3"></div>
+
+        <button class="seta seta-esquerda" onclick="mudarSlide(-1)">&#10094</button>
+        <button class="seta seta-direita" onclick="mudarSlide(1)">&#10095</button>
+
+
+        
+      <div class="slider-track" id="trilho">
+
+        <div class="slide">
+            <div class="jeans-compre">
+                <h1 class="calca-jeans">Calça <br />Jeans</h1>
+                <button class="compre-agora">Compre Agora</button>
+            </div>
+            <div class="container-calcas">
+                <h1 class="titulo-jeans">Jeans</h1>
+                <img class="calcas-banner" src="/assets/calca-1.svg" alt="calca-1" />
+                <img class="calcas-banner" src="/assets/calca-2.svg" alt="calca-2" />
+                <img class="calcas-banner" src="/assets/calca-3.svg" alt="calca-3" />
+            </div>
+        </div>
+
+        <div class="slide">
+            <div class="jeans-compre">
+                <h1 class="calca-jeans">Camisetas <br />Vip</h1> <button class="compre-agora">Ver Ofertas</button>
+            </div>
+            <div class="container-calcas container-camisetas">
+                <h1 class="titulo-camisetas titulo-jeans">Camisetas</h1>
+                <img class="calcas-banner" src="/assets/camiseta-feminina-1.svg" alt="camiseta-feminina-1" />
+                <img class="calcas-banner" src="/assets/camiseta-feminina-2.svg" alt="camiseta-feminina-2" />
+                <img class="calcas-banner" src="/assets/camiseta-feminina-3.svg" alt="camiseta-feminina-3" />
+            </div>
+        </div>
+
+
+         <div class="slide">
+            <div class="jeans-compre">
+                <h1 class="calca-jeans">Blusas <br />Vip</h1> <button class="compre-agora">Ver Ofertas</button>
+            </div>
+            <div class="container-calcas container-blusas">
+                <h1 class="titulo-jeans titulo-blusas">Blusas</h1>
+                <img class="calcas-banner" src="/assets/blusa-feminina-1.svg" alt="blusa-feminina-1" />
+                <img class="calcas-banner" src="/assets/blusa-feminina-2.svg" alt="blusa-feminina-2" />
+                <img class="calcas-banner" src="/assets/blusa-feminina-3.svg" alt="blusa-feminina-3" />
+            </div>
+        </div>
+
+
+           <div class="slide">
+            <div class="jeans-compre">
+                <h1 class="calca-jeans">Camisas<br />Vip</h1> <button class="compre-agora">Ver Ofertas</button>
+            </div>
+            <div class="container-calcas container-blusas">
+                <h1 class="titulo-jeans titulo-camisas">Camisas</h1>
+                <img class="calcas-banner" src="/assets/camisa-feminina-1.svg" alt="camisa-feminina-1" />
+                <img class="calcas-banner" src="/assets/camisa-feminina-2.svg" alt="camisa-feminina-2" />
+                <img class="calcas-banner" src="/assets/camisa-feminina-3.svg" alt="camisa-feminina-3" />
+            </div>
+        </div>
+
+      </div>
+   </section>
+
+    </main>
+
+    <script>
+      function abrirBurguer() {
+        let menuBurguer = document.getElementById("menuBurguer");
+
+        if (menuBurguer.style.display == "none") {
+          menuBurguer.style.display = "block";
+        } else {
+          menuBurguer.style.display = "none";
+        }
+
+        menuBurguer.addEventListener("click", function (event) {
+          event.stopPropagation();
+        });
+      }
+
+      document.addEventListener("click", function (event) {
+        let menuCategoria = document.querySelector(".container-menu-categoria");
+        let menuBurguer = document.getElementById("menuBurguer");
+
+        //target: é exatamente onde o usuario clica, neste caso estamos negando que ele tenha clicado
+        //no menu hamburguer ou em categoria
+        if (!menuCategoria.contains(event.target)) {
+          menuBurguer.style.display = "none";
+        }
+      });
+
+
+      var slideAtual = 0;
+      function mudarSlide(direcao){
+        //container do carrossel para ser arrastado ao clicar na seta
+        const trilho = document.getElementById('trilho');
+        const slidesTotal = document.querySelectorAll('.slide');
+        slideAtual += direcao;
+        
+
+        if(slideAtual >= slidesTotal.length){
+          slideAtual = 0;
+        }else if(slideAtual < 0){
+          slideAtual = slidesTotal.length;
+        }
+
+        trilho.style.transform = `translateX(-${slideAtual * 100}%)`
+
+        console.log(slidesTotal.length);
+        console.log(slideAtual);
+      }
+
+    </script>
+
+    <footer></footer>
+  </body>
+</html>

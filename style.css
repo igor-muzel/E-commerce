@@ -1,0 +1,416 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
+@font-face {
+  font-family: "magiona";
+  src: url("fonts/magiona-display-regular.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+
+  /* TIPOS DE FORMATOS:
+                
+opentype (otf);
+truetype (ttf);-embedded-opentype
+truetype-aat(apple advanced typography
+svg*/
+}
+
+:root {
+    /* Você pode dar o nome que quiser, ex: --cor-destaque, --rosa-neon */
+    --cor-primaria: #DF1AA3;
+    --cor-secundaria:#CC199A;
+    --cor-terciaria: #FFD0E8;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#img-pix{
+    width: 24px;
+    height: 21px;
+    padding: 0 5px 0 5px;
+}
+
+#vip-frete{
+    display: flex;
+    justify-content: center;
+    background-color:var(--cor-primaria);
+    color: #ffff;
+    padding: 10px;
+}
+
+#frete-brasil{
+    font-family: "Arimo", sans-serif;
+    font-style: italic;
+ 
+}
+
+#pix{
+    font-style: italic;
+    font-weight: 16px;
+}
+
+
+
+#vip-modas{
+    display: flex;
+    padding: 30px;
+}
+
+#container-navegacao{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-left: 50px;
+    padding-top: 15px;
+}
+
+#navegacao-header{
+    display: flex;
+    gap: 14px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    color: var(--cor-primaria);
+}
+
+#input-digite-procura{
+    text-align: center;
+    
+}
+
+#digite-procura{
+    width: 548px;
+    height: 60px;
+    border-radius: 10px;
+    border-color: #ccc;
+    background-image: url(assets/lupa.svg);
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    outline: none;
+    letter-spacing: 3px;
+    padding-left: 15px;
+}
+
+#digite-procura::placeholder{
+    padding-left: 48px;
+    
+}
+
+.ul-icones-header{
+    display: flex;
+    gap: 20px;
+    padding-left: 100px;
+    padding-top: 55px;
+}
+
+a{
+    
+    text-decoration: none;
+    color: inherit;
+}
+
+.li-icones-header{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    text-align: center;
+    align-items: center;
+    margin: auto;
+    
+}
+
+.container-opcoes-vip-modas{
+    
+    background-color: var(--cor-primaria);
+}
+
+.ul-opcoes-vip-modas{
+    display: flex;
+    
+    gap: 90px;
+    
+    padding: 0;
+    list-style: none;
+    text-align: center;
+    height: 60px;
+}
+
+.container-opcoes-vip-modas{
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    gap: 90px;
+
+}
+
+#categorias-li{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.opcoes-roupas{
+    font-family: "Arimo", sans-serif;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 502;
+    
+}
+
+.li-opcoes-vip-modas{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+#p-promocoes{
+    background-color: var(--cor-secundaria);
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    
+}
+
+.container-menu-categoria{
+    display: flex;
+    align-items: center;
+    position: relative;
+    gap: 5px;
+    color: #FFFFFF;
+}
+
+i#burguer{
+  color: #FFFFFF;  
+  cursor: pointer;
+}
+
+i#burguer:hover, .menu-categoria:hover{
+    background-color: var(--cor-secundaria);
+    cursor: pointer;
+}
+
+ #menuBurguer{
+    list-style: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    z-index: 1;
+    display: none;
+    min-width: 10px;
+}
+
+#lista-burguer{
+    list-style: none;
+    background-color: var(--cor-primaria);
+    padding: 0;
+    overflow: hidden;
+    min-width: 150px;
+    border-radius: 5px;
+    box-shadow: 0px 10px 16px 0px rgba(0,0,0,0.2);;
+    color: #FFFFFF;
+    
+}
+
+.pessoa:hover{
+    cursor: pointer;
+    background-color: var(--cor-secundaria);
+}
+
+.pessoa{
+    padding: 15px 20px;
+    color: #FFFFFF;
+    cursor: pointer;
+    transition: background 0.2s;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.pessoa:last-child {
+    border-bottom: none;
+}
+
+.container-banner{
+    display: flex;
+    position: relative;
+    z-index: 1;
+    justify-content: center;
+    background-color: var(--cor-terciaria);
+    gap: 234px;
+    height: 550px;
+    overflow: hidden;
+}
+
+.calcas-banner{
+    padding: 10px 10px 0 10px;
+}
+
+.jeans-compre {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    position: relative; 
+}
+
+.jeans-compre::before{
+    content: "";
+    position: relative;
+    width: 2px;
+    height: 146px;
+    background-color:var(--cor-primaria);
+}
+
+.jeans-compre::after{
+    content: "";
+    position: relative;
+    width: 2px;
+    margin-top: 30px;
+    height: 146px;
+    background-color: var(--cor-primaria);
+    left: 1;
+}
+
+.calca-jeans{
+    padding-bottom: 21px;
+    font-family:'magiona',Georgia, 'san-serif';
+    font-weight: 400px;
+    font-size: 100px;
+    letter-spacing: 2px;
+    text-align: center;
+
+}
+
+.compre-agora{
+    padding: 10px;
+    background-color: white;
+    border-color: #ffff;
+    border: 1px;
+    font-family: 'Lucida Sans',Georgia,'san-serif';
+    font-size: 15px;
+}
+
+.bolinha {
+    position: absolute;
+    background-color: white;
+    border-radius: 50%; /* Faz virar um círculo perfeito */
+    z-index: 0; /* Fica atrás do texto e das imagens */
+    pointer-events: none; /* O mouse ignora elas (não atrapalha clicar) */
+}
+
+.bolinha-1 {
+    width: 150px;
+    height: 150px;
+    top: -40px; /* Sobe um pouco pra ser cortada */
+    left: -50px; /* Vai pra esquerda pra ser cortada */
+    border: 2px solid var(--cor-primaria); /* Opcional: Borda rosa se quiser igual ao design */
+    background-color: white;
+}
+
+.bolinha-2 {
+    width: 60px;
+    height: 60px;
+    top: 30%;
+    left: 35%; /* Ajuste para ficar entre o texto e a calça */
+}
+
+/* 5. Bolinha 3: Grande embaixo (Cortada) */
+.bolinha-3 {
+    width: 200px;
+    height: 200px;
+    bottom: -80px; /* Desce para ser cortada */
+    left: 30%;
+}
+
+
+.titulo-jeans{
+    position: absolute;
+    top: 25%;
+    left: 45%;
+    font-size: 200px;
+    -webkit-text-stroke: 2px white;
+    color: transparent;
+    font-family: 'Magiona', serif;
+   
+   
+}
+
+.container-banner{
+    position: relative;
+    overflow: hidden;
+
+    display: block;
+
+}
+
+.slider-track{
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    width: 100%;
+    height: 100%;
+}
+
+.slide{
+    min-width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+    flex-shrink: 0;
+    box-sizing: border-box;
+}
+
+.seta{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: transparent;
+    border: none;
+    color: var(--cor-primaria);
+    font-size: 40px;
+    cursor: pointer;
+    z-index: 10;
+    padding: 20px;
+    transition: 0.3s;
+
+}
+
+.seta:hover {
+    color: white; 
+    background-color: rgba(0,0,0,0.1);
+    border-radius: 50%;
+}
+
+.seta-esquerda {
+    left: 20px;
+}
+
+.seta-direita{
+    right: 20px;
+}
+
+.container-calcas{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1; /* Garante a ordem das camadas */
+}
+
+.titulo-camisetas{
+    left: 10px;
+}
+
+.titulo-camisas{
+    left: 10px;
+}
+
+@media (max-width: 1200px) {
+    .slide {
+        gap: 50px;
+    }
+}
+
